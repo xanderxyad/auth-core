@@ -1,1 +1,1 @@
-# auth-core!
+# auth-core
